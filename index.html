@@ -8,8 +8,8 @@
 <style>
 body {
     font-family: Arial, sans-serif;
-    background: #f4f6f8;
-    color: #243244;
+    background: #EDE5D8;
+    color: #000000;
     margin: 30px;
 }
 
@@ -18,24 +18,30 @@ main {
     margin: auto;
 }
 
-h1 { color: #153e63; }
+h1 {
+    color: #000000;
+}
 
 section {
-    background: white;
+    background: #FAF6EF;
     padding: 20px;
     margin: 20px 0;
-    border: 1px solid #ddd;
+    border: 1px solid #C9BBA5;
     border-radius: 8px;
 }
 
 button {
-    background: #315d80;
-    color: white;
+    background: #D5C4AA;
+    color: #000000;
     padding: 10px 18px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
     margin: 4px;
+}
+
+button:hover:not(:disabled) {
+    filter: brightness(0.95);
 }
 
 button:disabled {
@@ -72,16 +78,24 @@ button:disabled {
 }
 
 .node {
-    background: #e4eef8;
-    color: #243244;
+    background: #E4EEF8;
+    color: #000000;
     border: 1px solid #999;
     min-width: 130px;
     line-height: 1.5;
 }
 
-.integer { background: #d4edda; }
-.pruned { background: #f8d7da; }
-.pending { background: #eeeeee; }
+.integer {
+    background: #D4EDDA;
+}
+
+.pruned {
+    background: #F8D7DA;
+}
+
+.pending {
+    background: #EEEEEE;
+}
 
 .branch {
     font-size: 13px;
@@ -89,7 +103,8 @@ button:disabled {
 }
 
 #details {
-    background: #f4f6f8;
+    background: #F2EADF;
+    color: #000000;
     padding: 15px;
     border-radius: 5px;
 }
